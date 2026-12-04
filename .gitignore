@@ -101,7 +101,6 @@ hw/mcu/mindmotion
 hw/mcu/nordic/nrfx
 hw/mcu/nuvoton
 hw/mcu/nxp
-hw/mcu/raspberry_pi
 hw/mcu/renesas
 hw/mcu/silabs
 hw/mcu/sony/cxd56/spresense-exported-sdk
